@@ -54,7 +54,16 @@ Run `pytest` in the project root to execute unit tests.
 - Handles basic PDFs; may not work with encrypted or very complex files.
 - Web app uses temporary files; ensure disk space.
 
-## Contributing
-Feel free to open issues or PRs!
+## ⚠️ License & Usage Notice
 
-Author: Inspired by Grok's guidance for Prachi's major project.
+This project is created for learning and demonstration purposes.
+
+You are NOT allowed to:
+❌ Copy the code
+❌ Reuse the project
+❌ Submit it as your own
+❌ Use it commercially
+
+Permission is required from the author for any usage.
+
+© Prachi Saini – All Rights Reserved
